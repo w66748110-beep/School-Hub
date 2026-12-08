@@ -1,0 +1,6 @@
+{
+  "name": "ScholarHub - Academic Learning Suite",
+  "description": "Interactive educational learning portal featuring mathematics drills, physical science simulations, and reference curriculum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
